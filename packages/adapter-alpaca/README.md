@@ -6,6 +6,14 @@ The package maps Alpaca WebSocket payloads into provider-neutral Relay events. I
 is both a usable Alpaca integration and a reference for implementing another
 provider adapter.
 
+> **Market-data rights:** This adapter normalizes Alpaca payloads; it does not
+> grant display or redistribution rights. Alpaca's
+> [Customer Agreement](https://files.alpaca.markets/disclosures/library/AcctAppMarginAndCustAgmt.pdf)
+> restricts reproducing, distributing, selling, or commercially exploiting its
+> market data without written consent. Review the current terms for your
+> account, feed, and intended use, and do the same for any other broker,
+> exchange, or third-party data API you connect to.
+
 ## Supported Data
 
 The current stock stream adapter supports:
@@ -55,8 +63,9 @@ await connection.client.subscribe({
 });
 ```
 
-The Node helper targets the npm `ws` package. Authentication and feed access
-depend on the configured Alpaca account.
+The Node helper targets the npm `ws` package. Authentication and
+[feed access](https://docs.alpaca.markets/us/docs/market-data-faq) depend on the
+configured Alpaca account.
 
 ## Normalization
 
